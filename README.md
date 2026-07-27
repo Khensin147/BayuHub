@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Khensin147/Khensin147/main/ssstik.io_@yvngluta_1785151361489%20(1).gif" width="400" />
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Khensin147&label=Profile%20Views&color=6f42c1&style=flat" alt="profile views"/>
 </p>
 
@@ -70,6 +66,10 @@
   <a href="https://www.instagram.com/_satriabyu/" target="_blank">
     <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Khensin147/Khensin147/main/ssstik.io_@yvngluta_1785151361489%20(1).gif" width="400" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" />
