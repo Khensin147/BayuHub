@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Khensin147/Khensin147/main/ssstik.io_@yvngluta_1785151361489%20(1).gif" width="400" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Khensin147&label=Profile%20Views&color=6f42c1&style=flat" alt="profile views"/>
 </p>
 
