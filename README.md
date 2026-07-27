@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <b>Mobile Developer | Flutter & Dart</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Mobile+Developer+%7C+Flutter+%26+Dart" />
 </p>
 
 <p align="center">
